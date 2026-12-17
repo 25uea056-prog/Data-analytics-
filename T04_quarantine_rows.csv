@@ -1,0 +1,3 @@
+source_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,reject_reason
+4,ORD-9102,2026-03-02,East,Home,2,120,60.00,0,conflicting duplicate order_id
+5,ORD-9102,2026-03-02,East,Home,9,120,60.00,0,conflicting duplicate order_id

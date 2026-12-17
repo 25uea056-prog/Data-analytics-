@@ -1,0 +1,51 @@
+source_row,order_id,step,issue,action,detail
+6,ORD-0164,2_trim_category,Category label 'home ' had whitespace/case problem,Standardised to 'Home',
+38,ORD-0149,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-02-20' unit_price=''
+61,ORD-0004,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+70,ORD-0141,2_trim_category,Category label 'home ' had whitespace/case problem,Standardised to 'Home',
+78,ORD-0018,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='80'
+85,ORD-0137,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='250'
+90,ORD-0002,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-04-19' unit_price=''
+103,ORD-0065,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-05-12' unit_price=''
+113,ORD-0154,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='900'
+123,ORD-0069,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='80'
+135,ORD-0001,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='250'
+138,ORD-0013,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+139,ORD-0002,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+147,ORD-0035,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='900'
+165,ORD-0118,2_trim_category,Category label 'office ' had whitespace/case problem,Standardised to 'Office',
+189,ORD-0001,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+200,ORD-0003,2_trim_category,Category label 'electronics ' had whitespace/case problem,Standardised to 'Electronics',
+205,ORD-0052,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='250'
+208,ORD-0003,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+220,ORD-0044,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-03-06' unit_price=''
+229,ORD-0007,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+235,ORD-0016,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+241,ORD-0024,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+258,ORD-0086,2_quarantine,invalid date; missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='invalid-date' unit_price=''
+277,ORD-0011,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+315,ORD-0012,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+317,ORD-0009,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+320,ORD-0026,2_trim_category,Category label 'accessories ' had whitespace/case problem,Standardised to 'Accessories',
+329,ORD-0008,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+354,ORD-0103,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='80'
+357,ORD-0019,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+371,ORD-0128,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-05-03' unit_price=''
+381,ORD-0049,2_trim_category,Category label 'home ' had whitespace/case problem,Standardised to 'Home',
+384,ORD-0018,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+392,ORD-0107,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-05-22' unit_price=''
+398,ORD-0072,2_trim_category,Category label 'home ' had whitespace/case problem,Standardised to 'Home',
+401,ORD-0022,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+402,ORD-0021,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+409,ORD-0120,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='invalid-date' unit_price='900'
+432,ORD-0006,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+446,ORD-0023,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-04-10' unit_price=''
+453,ORD-0025,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+465,ORD-0005,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+467,ORD-0014,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+469,ORD-0023,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+472,ORD-0010,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+480,ORD-0020,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+496,ORD-0095,2_trim_category,Category label 'home ' had whitespace/case problem,Standardised to 'Home',
+503,ORD-0015,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+525,ORD-0017,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),

@@ -1,0 +1,8 @@
+metric,value
+raw rows read,4
+exact duplicates removed,1
+rows quarantined,2
+clean rows accepted,1
+check: duplicates + quarantined + clean == raw,PASS
+returned rows in clean (revenue = 0),0
+"total line_revenue (valid, non-returned)",240.0

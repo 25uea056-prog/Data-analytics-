@@ -1,0 +1,8 @@
+source_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,reject_reason
+3,ORD-9002,2026-02-02,North,Office,-2,80,50.00,0,invalid quantity
+4,ORD-9003,2026-02-03,East,Home,2.5,120,60.00,0,invalid quantity
+5,BAD-ID,2026-02-04,West,Home,1,120,60.00,0,malformed order_id
+6,ORD-9005,2026-02-05,South,Moon,1,120,60.00,0,unknown category
+7,ORD-9006,2026-02-06,South,Home,1,120,60.00,7,returned not 0/1
+8,ORD-9007,2026-02-30,South,Home,1,120,60.00,0,invalid date
+9,ORD-9008,2026-02-08,South,Home,1,-5,60.00,0,missing or non-positive unit_price

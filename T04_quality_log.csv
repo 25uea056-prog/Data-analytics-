@@ -1,0 +1,6 @@
+source_row,order_id,step,issue,action,detail
+3,ORD-9101,1_exact_duplicate,Exact duplicate of an earlier row,Removed (kept first copy),
+4,ORD-9102,1b_id_conflict,Same order_id with different content,Quarantined for review,
+4,ORD-9102,2_quarantine,conflicting duplicate order_id,Quarantined (excluded from clean CSV),date='2026-03-02' unit_price='120'
+5,ORD-9102,1b_id_conflict,Same order_id with different content,Quarantined for review,
+5,ORD-9102,2_quarantine,conflicting duplicate order_id,Quarantined (excluded from clean CSV),date='2026-03-02' unit_price='120'

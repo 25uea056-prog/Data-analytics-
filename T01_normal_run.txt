@@ -1,0 +1,8 @@
+                                        metric     value
+                                 raw rows read       525
+                      exact duplicates removed        25
+                              rows quarantined        17
+                           clean rows accepted       483
+check: duplicates + quarantined + clean == raw      PASS
+          returned rows in clean (revenue = 0)        39
+      total line_revenue (valid, non-returned)  699180.0

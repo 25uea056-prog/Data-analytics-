@@ -1,0 +1,3 @@
+does_not_exist.csv -> exit 1 | ERROR: Input file not found: does_not_exist.csv
+empty_file.csv -> exit 1 | ERROR: Input file is empty (0 bytes)
+header_only.csv -> exit 1 | ERROR: Input file has a header but no data rows

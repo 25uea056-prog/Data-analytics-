@@ -1,0 +1,8 @@
+source_row,order_id,step,issue,action,detail
+3,ORD-9002,2_quarantine,invalid quantity,Quarantined (excluded from clean CSV),date='2026-02-02' unit_price='80'
+4,ORD-9003,2_quarantine,invalid quantity,Quarantined (excluded from clean CSV),date='2026-02-03' unit_price='120'
+5,BAD-ID,2_quarantine,malformed order_id,Quarantined (excluded from clean CSV),date='2026-02-04' unit_price='120'
+6,ORD-9005,2_quarantine,unknown category,Quarantined (excluded from clean CSV),date='2026-02-05' unit_price='120'
+7,ORD-9006,2_quarantine,returned not 0/1,Quarantined (excluded from clean CSV),date='2026-02-06' unit_price='120'
+8,ORD-9007,2_quarantine,invalid date,Quarantined (excluded from clean CSV),date='2026-02-30' unit_price='120'
+9,ORD-9008,2_quarantine,missing or non-positive unit_price,Quarantined (excluded from clean CSV),date='2026-02-08' unit_price='-5'

@@ -1,0 +1,9 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-9001,2026-02-01,North,Office,3,80,50.00,0
+ORD-9002,2026-02-02,North,Office,-2,80,50.00,0
+ORD-9003,2026-02-03,East,Home,2.5,120,60.00,0
+BAD-ID,2026-02-04,West,Home,1,120,60.00,0
+ORD-9005,2026-02-05,South,Moon,1,120,60.00,0
+ORD-9006,2026-02-06,South,Home,1,120,60.00,7
+ORD-9007,2026-02-30,South,Home,1,120,60.00,0
+ORD-9008,2026-02-08,South,Home,1,-5,60.00,0
